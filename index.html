@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Esparza Dentistry | Dental Implants & Invisalign in Ontario, Chino & Rialto, CA</title>
+<meta name="claude:search" content="Bilingual English and Spanish website for a family dental practice with three offices in Southern California, focused on dental implants, mini implants and Invisalign. Visitors read about the doctors, services, real patient reviews and offices, and request a free consultation. Navy and yellow brand colors with a photo hero, service cards, reviews and a sticky mobile call bar." />
+<meta name="description" content="Dental implants, mini implants and Invisalign in Ontario, Chino and Rialto, CA. Family practice serving the community for over 25 years. Se habla español. Book your free consultation." />
+<link rel="icon" type="image/png" href="assets/favicon.png" />
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+<meta name="theme-color" content="#242F73" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Esparza Dentistry" />
+<meta property="og:title" content="Esparza Dentistry | Dental Implants & Invisalign" />
+<meta property="og:description" content="Free implant and Invisalign consultation. Family practice in Ontario, Chino and Rialto, CA. Se habla español." />
+<meta property="og:image" content="assets/og-image.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dentist",
+  "name": "Esparza Dentistry",
+  "image": "assets/equipo.jpg",
+  "telephone": "+19099221400",
+  "knowsLanguage": ["en", "es"],
+  "address": { "@type": "PostalAddress", "streetAddress": "213 W G St Suite B", "addressLocality": "Ontario", "addressRegion": "CA", "postalCode": "91762", "addressCountry": "US" },
+  "department": [
+    { "@type": "Dentist", "name": "Esparza Dentistry Chino", "telephone": "+19096962144", "address": { "@type": "PostalAddress", "streetAddress": "5250 Philadelphia St Unit 0", "addressLocality": "Chino", "addressRegion": "CA", "postalCode": "91710", "addressCountry": "US" } },
+    { "@type": "Dentist", "name": "Esparza Dentistry Rialto", "telephone": "+19098638001", "address": { "@type": "PostalAddress", "streetAddress": "786 E Foothill Blvd #D", "addressLocality": "Rialto", "addressRegion": "CA", "postalCode": "92376", "addressCountry": "US" } }
+  ],
+  "medicalSpecialty": "Dentistry"
+}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Lora:ital,wght@0,500;0,600;1,500&family=Great+Vibes&display=swap" rel="stylesheet" />
+<style>
+  /* Same structure as the Dental Haro template, recolored with Esparza's own brand:
+     navy #242F73 (logo ring and menu) + yellow #EDCD47 (logo tooth and top bar). */
+  :root {
+    --navy: #242F73; --navy-dark: #161D4A; --navy-soft: rgba(36,47,115,0.08);
+    --yellow: #EDCD47; --yellow-dark: #C9A92A; --yellow-soft: #FBF5DA;
+    --white: #FFFFFF; --off: #F5F7FB; --text: #2B3250; --gray: #5E6584; --border: #E2E6F0;
+    --fd: 'Poppins', sans-serif; --fs: 'Lora', serif;
+    --r-s: 6px; --r-m: 12px; --r-l: 18px;
+    --sh-1: 0 1px 2px rgba(22,29,74,0.05), 0 10px 26px rgba(22,29,74,0.07);
+    --sh-2: 0 2px 6px rgba(22,29,74,0.06), 0 22px 54px rgba(22,29,74,0.13);
+    --ease: cubic-bezier(0.22,1,0.36,1);
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body { font-family: var(--fd); color: var(--text); background: var(--white); overflow-x: hidden; -webkit-font-smoothing: antialiased; font-size: 16px; }
+  img { max-width: 100%; display: block; }
+  a { text-decoration: none; color: inherit; }
+  button { font-family: var(--fd); }
+  :focus-visible { outline: 2px solid var(--yellow-dark); outline-offset: 3px; }
+  h1, h2, h3, .sec-title, .doc-name { font-family: var(--fd); font-weight: 700; letter-spacing: -0.02em; color: var(--navy); text-wrap: balance; }
+  p { text-wrap: pretty; }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } html { scroll-behavior: auto; } }
+
+  /* TOP BAR */
+  .topbar { background: var(--yellow); color: var(--navy-dark); font-size: 0.82rem; font-weight: 600; text-align: center; padding: 0.55rem 1rem; }
+  .topbar a { text-decoration: underline; text-underline-offset: 3px; }
+
+  /* NAVBAR */
+  .navbar { position: sticky; top: 0; z-index: 1000; background: rgba(255,255,255,0.96); backdrop-filter: saturate(180%) blur(12px); border-bottom: 1px solid var(--border); padding: 0 2.4rem; height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+  .nav-logo { display: flex; align-items: center; gap: 10px; }
+  .nav-logo img { height: 54px; width: 54px; object-fit: contain; }
+  .nav-logo span { font-weight: 700; color: var(--navy); font-size: 1.05rem; line-height: 1.1; }
+  .nav-logo small { display: block; font-weight: 500; color: var(--gray); font-size: 0.7rem; }
+  .nav-links { display: flex; gap: 1.8rem; list-style: none; }
+  .nav-links a { font-size: 0.86rem; font-weight: 500; color: var(--navy); }
+  .nav-links a:hover { color: var(--yellow-dark); }
+  .nav-right { display: flex; align-items: center; gap: 0.8rem; }
+  .lang { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; border: 1px solid var(--border); background: white; color: var(--navy); border-radius: 99px; padding: 0 0.9rem; font-size: 0.78rem; font-weight: 600; cursor: pointer; }
+  .lang svg { width: 15px; height: 15px; fill: var(--navy); }
+  .nav-cta { display: flex; align-items: center; gap: 8px; background: var(--navy); color: white; padding: 0.75rem 1.2rem; border-radius: var(--r-s); font-size: 0.8rem; font-weight: 600; white-space: nowrap; }
+  .nav-cta svg { width: 14px; height: 14px; fill: white; }
+  .nav-cta:hover { background: var(--navy-dark); }
+  .nav-burger { display: none; flex-direction: column; justify-content: center; gap: 5px; width: 40px; height: 40px; background: none; border: none; cursor: pointer; padding: 8px; }
+  .nav-burger span { display: block; height: 2px; background: var(--navy); }
+
+  /* HERO */
+  .hero { position: relative; display: flex; align-items: center; min-height: 82vh; overflow: hidden; background: var(--white); }
+  .hero-photo { position: absolute; inset: 0; background: url('assets/dra-blanca-fundadora.jpg') right center / cover no-repeat; }
+  .hero-fade { position: absolute; inset: 0; background: linear-gradient(90deg, #fff 0%, #fff 34%, rgba(255,255,255,0.9) 44%, rgba(255,255,255,0.2) 58%, rgba(255,255,255,0) 66%); }
+  .hero-inner { position: relative; z-index: 1; width: 100%; max-width: 1240px; margin: 0 auto; padding: 4rem 2.4rem; }
+  .hero-inner > * { max-width: 590px; }
+  .hero-badge { display: inline-flex; align-items: center; gap: 8px; background: var(--yellow-soft); color: var(--navy-dark); border: 1px solid #F1DE8C; border-radius: 99px; padding: 0.45rem 0.95rem; font-size: 0.8rem; font-weight: 600; margin-bottom: 1.4rem; }
+  .hero-badge svg { width: 15px; height: 15px; fill: var(--navy); }
+  .hero h1 { font-size: clamp(2.3rem, 5vw, 3.7rem); line-height: 1.07; margin-bottom: 1.3rem; }
+  .hero h1 em { font-family: var(--fs); font-style: italic; font-weight: 500; color: var(--navy); background: linear-gradient(transparent 62%, var(--yellow) 62%); padding: 0 4px; }
+  .hero-sub { font-size: 1.08rem; line-height: 1.7; color: var(--gray); margin-bottom: 2rem; max-width: 500px; }
+  .hero-ctas { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+  .btn-yellow { display: inline-flex; align-items: center; gap: 10px; background: var(--yellow); color: var(--navy-dark); padding: 1.05rem 1.8rem; border-radius: var(--r-s); font-size: 0.92rem; font-weight: 700; box-shadow: 0 8px 22px rgba(237,205,71,0.4); transition: transform .2s var(--ease), background .2s; }
+  .btn-yellow svg { width: 15px; height: 15px; fill: var(--navy-dark); }
+  .btn-yellow:hover { background: #F3D85F; transform: translateY(-2px); }
+  .btn-ghost { display: inline-flex; align-items: center; gap: 9px; color: var(--navy); font-size: 0.92rem; font-weight: 600; padding: 1rem 1.3rem; border: 1.5px solid var(--navy); border-radius: var(--r-s); }
+  .btn-ghost svg { width: 15px; height: 15px; fill: var(--navy); }
+  .btn-ghost:hover { background: var(--navy); color: white; } .btn-ghost:hover svg { fill: white; }
+  .hero-trust { display: flex; gap: 1.6rem; flex-wrap: wrap; margin-top: 2.2rem; font-size: 0.85rem; color: var(--navy); font-weight: 600; }
+  .hero-trust span { display: flex; align-items: center; gap: 7px; }
+  .hero-trust svg { width: 16px; height: 16px; fill: var(--yellow-dark); }
+
+  /* VALUE STRIP */
+  .vstrip { padding: 0 2.4rem; background: white; }
+  .vstrip-inner { max-width: 1160px; margin: 0 auto; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); border-top: 1px solid var(--border); }
+  .vcard { display: flex; gap: 1.1rem; padding: 2.3rem 2rem 2.3rem 0; }
+  .vcard + .vcard { padding-left: 2rem; border-left: 1px solid var(--border); }
+  .vicon { width: 44px; height: 44px; border-radius: var(--r-s); flex-shrink: 0; background: var(--navy-soft); display: flex; align-items: center; justify-content: center; }
+  .vicon svg { width: 21px; height: 21px; fill: var(--navy); }
+  .vtitle { font-weight: 600; font-size: 0.98rem; margin-bottom: 0.35rem; color: var(--navy); }
+  .vdesc { font-size: 0.88rem; line-height: 1.65; color: var(--gray); }
+
+  /* SECTIONS */
+  .sec { padding: 6.5rem 2.4rem; }
+  .sec-in { max-width: 1160px; margin: 0 auto; }
+  .eyebrow { font-size: 0.82rem; font-weight: 600; color: var(--yellow-dark); margin-bottom: 0.8rem; }
+  .sec-title { font-size: clamp(1.8rem, 3vw, 2.6rem); line-height: 1.15; margin-bottom: 1.2rem; }
+  .sec-body { font-size: 1rem; line-height: 1.8; color: var(--gray); max-width: 580px; }
+  .sec-head { text-align: center; max-width: 680px; margin: 0 auto; }
+  .sec-head .sec-body { margin: 0 auto; }
+
+  /* ABOUT */
+  .about-grid { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 5rem; align-items: center; }
+  .about-imgs { position: relative; }
+  .about-main { width: 100%; border-radius: var(--r-l); overflow: hidden; box-shadow: var(--sh-2); aspect-ratio: 4/3; object-fit: cover; }
+  .about-badge { position: absolute; top: -22px; left: -22px; background: var(--navy); color: white; border-radius: var(--r-m); padding: 1.1rem 1.4rem; box-shadow: var(--sh-2); text-align: center; }
+  .about-badge b { display: block; font-size: 2.2rem; line-height: 1; color: var(--yellow); }
+  .about-badge span { font-size: 0.72rem; font-weight: 500; color: rgba(255,255,255,0.8); }
+  .about-award { position: absolute; bottom: -24px; right: -18px; background: white; border-radius: var(--r-m); padding: 0.9rem 1.2rem; box-shadow: var(--sh-2); display: flex; align-items: center; gap: 11px; max-width: 270px; }
+  .about-award svg { width: 30px; height: 30px; fill: var(--yellow-dark); flex-shrink: 0; }
+  .about-award strong { display: block; font-size: 0.86rem; color: var(--navy); }
+  .about-award small { font-size: 0.74rem; color: var(--gray); }
+  .mini-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.4rem 2rem; margin-top: 2.2rem; }
+  .mini { padding-top: 1rem; border-top: 2px solid var(--yellow); }
+  .mini-t { font-weight: 600; font-size: 0.9rem; color: var(--navy); margin-bottom: 0.3rem; }
+  .mini-d { font-size: 0.84rem; line-height: 1.6; color: var(--gray); }
+
+  /* DOCTORS */
+  #doctores { background: var(--off); }
+  .docs { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 1.4rem; margin-top: 3rem; }
+  .dcard { background: white; border: 1px solid var(--border); border-radius: var(--r-m); overflow: hidden; }
+  .dcard img { width: 100%; aspect-ratio: 4/5; object-fit: cover; object-position: top; }
+  .dbody { padding: 1.3rem 1.3rem 1.5rem; }
+  .dcard .doc-name { font-size: 1.12rem; margin-bottom: 0.3rem; }
+  .dcard .drole { font-size: 0.8rem; font-weight: 600; color: var(--yellow-dark); margin-bottom: 0.8rem; }
+  .dcard p { font-size: 0.86rem; line-height: 1.65; color: var(--gray); }
+  .doc-quote { max-width: 760px; margin: 3rem auto 0; text-align: center; font-family: var(--fs); font-style: italic; font-size: 1.25rem; line-height: 1.6; color: var(--navy); }
+
+  /* COUNTERS */
+  .counters { background: var(--navy); padding: 4.4rem 2.4rem; }
+  .counters-in { max-width: 1060px; margin: 0 auto; display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 2rem; text-align: center; }
+  .counters-in > div + div { border-left: 1px solid rgba(255,255,255,0.15); }
+  .cnt-num { font-size: 2.7rem; font-weight: 700; color: var(--yellow); line-height: 1; }
+  .cnt-lbl { font-size: 0.82rem; color: rgba(255,255,255,0.8); margin-top: 0.6rem; }
+
+  /* OFFERS (implants + Invisalign) */
+  .offers { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.8rem; margin-top: 3.2rem; }
+  .offer { position: relative; border-radius: var(--r-l); overflow: hidden; background: var(--navy-dark); color: white; min-height: 400px; display: flex; align-items: flex-end; box-shadow: var(--sh-2); }
+  .offer-bg { position: absolute; inset: 0; background-size: cover; background-position: center top; opacity: 0.8; }
+  .offer::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(22,29,74,0) 20%, rgba(22,29,74,0.95) 78%); }
+  .offer-body { position: relative; z-index: 1; padding: 2rem; }
+  .offer-tag { display: inline-block; background: var(--yellow); color: var(--navy-dark); font-size: 0.78rem; font-weight: 700; padding: 0.35rem 0.8rem; border-radius: 99px; margin-bottom: 0.9rem; }
+  .offer h3 { color: white; font-size: 1.7rem; margin-bottom: 0.6rem; }
+  .offer ul { list-style: none; margin: 0 0 1.4rem; display: grid; gap: 0.4rem; }
+  .offer li { display: flex; gap: 9px; align-items: flex-start; font-size: 0.92rem; color: rgba(255,255,255,0.9); }
+  .offer li svg { width: 16px; height: 16px; fill: var(--yellow); flex-shrink: 0; margin-top: 3px; }
+
+  /* SERVICES */
+  .svc-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.8rem; margin-top: 3.2rem; }
+  .scard { background: white; border-radius: var(--r-m); overflow: hidden; border: 1px solid var(--border); display: flex; flex-direction: column; transition: box-shadow .3s var(--ease), transform .3s var(--ease); }
+  .scard:hover { box-shadow: var(--sh-1); transform: translateY(-3px); }
+  .scard-img { height: 200px; background-size: cover; background-position: center; background-color: var(--off); }
+  .scard-body { padding: 1.4rem 1.5rem 1.6rem; display: flex; flex-direction: column; flex: 1; }
+  .stag { font-size: 0.76rem; font-weight: 600; color: var(--yellow-dark); margin-bottom: 0.5rem; }
+  .sname { font-weight: 700; font-size: 1.15rem; color: var(--navy); margin-bottom: 0.5rem; }
+  .sdesc { font-size: 0.88rem; line-height: 1.65; color: var(--gray); margin-bottom: 1.2rem; flex: 1; }
+  .btn-line { display: inline-flex; align-items: center; gap: 8px; align-self: flex-start; min-height: 44px; color: var(--navy); font-size: 0.86rem; font-weight: 600; border-bottom: 2px solid var(--yellow); }
+  .btn-line svg { width: 14px; height: 14px; fill: var(--navy); }
+
+  /* WHY */
+  .why-grid { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 5rem; align-items: center; }
+  .why-img { border-radius: var(--r-l); box-shadow: var(--sh-2); overflow: hidden; aspect-ratio: 5/4; }
+  .why-img img { width: 100%; height: 100%; object-fit: cover; }
+  .checklist { list-style: none; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0.9rem 1.6rem; margin-top: 2rem; }
+  .checklist li { display: flex; gap: 10px; align-items: flex-start; font-size: 0.92rem; }
+  .checklist svg { width: 17px; height: 17px; fill: var(--yellow-dark); flex-shrink: 0; margin-top: 2px; }
+  .fin { margin-top: 2rem; padding: 1.2rem 1.4rem; background: var(--yellow-soft); border-radius: var(--r-m); font-size: 0.88rem; color: var(--navy-dark); line-height: 1.6; }
+  .fin b { display: block; margin-bottom: 0.2rem; }
+
+  /* REVIEWS */
+  #resenas { background: var(--off); }
+  .rgrid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.6rem; margin-top: 3rem; }
+  .rcard { background: white; border: 1px solid var(--border); border-radius: var(--r-m); padding: 1.6rem; display: flex; flex-direction: column; }
+  .rstars { display: flex; gap: 2px; margin-bottom: 0.9rem; }
+  .rstars svg { width: 16px; height: 16px; fill: var(--yellow-dark); }
+  .rtext { font-family: var(--fs); font-style: italic; font-size: 1rem; line-height: 1.6; color: var(--text); flex: 1; }
+  .rname { margin-top: 1rem; font-size: 0.82rem; font-weight: 700; color: var(--navy); }
+  .reviews-cta { text-align: center; margin-top: 2.6rem; }
+
+  /* PROCESS */
+  .proc-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 3rem; margin-top: 3.4rem; position: relative; }
+  .proc-grid::before { content: ''; position: absolute; top: 25px; left: 16%; right: 16%; height: 2px; background: var(--yellow-soft); }
+  .pstep { position: relative; text-align: center; }
+  .pnum { width: 52px; height: 52px; border-radius: 50%; margin: 0 auto 1.3rem; background: var(--yellow); color: var(--navy-dark); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 1.2rem; }
+  .ptitle { font-weight: 600; font-size: 1.02rem; color: var(--navy); margin-bottom: 0.5rem; }
+  .pdesc { font-size: 0.9rem; line-height: 1.7; color: var(--gray); max-width: 300px; margin: 0 auto; }
+
+  /* CTA MID */
+  .cta-mid { background: var(--navy); padding: 4.6rem 2.4rem; text-align: center; color: white; }
+  .cta-mid h2 { color: white; font-size: clamp(1.7rem,3vw,2.4rem); margin-bottom: 0.8rem; }
+  .cta-mid p { color: rgba(255,255,255,0.82); max-width: 560px; margin: 0 auto 2rem; line-height: 1.7; }
+  .cta-mid .hero-ctas { justify-content: center; }
+  .cta-mid .btn-ghost { color: white; border-color: rgba(255,255,255,0.6); } .cta-mid .btn-ghost svg { fill: white; }
+
+  /* BOOKING */
+  .book { max-width: 760px; margin: 3rem auto 0; background: white; border: 1px solid var(--border); border-radius: var(--r-l); box-shadow: var(--sh-1); padding: 2.4rem; }
+  .fg { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0.9rem; }
+  .fg .full { grid-column: 1/-1; }
+  .fi { width: 100%; min-height: 48px; padding: 0.8rem 1rem; border: 1px solid var(--border); border-radius: var(--r-s); font-family: var(--fd); font-size: 16px; color: var(--text); background: #FBFCFE; }
+  .fi:focus { border-color: var(--navy); outline: none; box-shadow: 0 0 0 3px var(--navy-soft); }
+  .btn-main { width: 100%; min-height: 52px; background: var(--yellow); color: var(--navy-dark); border: none; border-radius: var(--r-s); font-size: 0.95rem; font-weight: 700; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 9px; }
+  .btn-main svg { width: 15px; height: 15px; fill: var(--navy-dark); }
+  .book-note { margin-top: 1rem; font-size: 0.85rem; color: var(--gray); text-align: center; line-height: 1.6; }
+  .book-note a { color: var(--navy); font-weight: 600; }
+  .book-ok { display: none; margin-top: 1rem; padding: 1rem; background: var(--yellow-soft); border-radius: var(--r-s); font-size: 0.9rem; color: var(--navy-dark); text-align: center; }
+
+  /* CONTACT */
+  #contacto { background: var(--off); }
+  .ogrid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.6rem; margin-top: 3rem; }
+  .ocard { background: white; border: 1px solid var(--border); border-radius: var(--r-m); padding: 0 1.6rem 1.4rem; display: flex; flex-direction: column; gap: 0.6rem; overflow: hidden; }
+  .ophoto { margin: 0 -1.6rem 0.6rem; width: calc(100% + 3.2rem); max-width: none; aspect-ratio: 16/10; object-fit: cover; }
+  .ocity { font-weight: 700; font-size: 1.15rem; color: var(--navy); }
+  .oaddr { font-size: 0.9rem; line-height: 1.6; color: var(--gray); }
+  .ophone, .omaps { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 600; font-size: 0.92rem; color: var(--navy); }
+  .ophone svg, .omaps svg { width: 15px; height: 15px; fill: var(--yellow-dark); }
+  .map-wrap { margin-top: 2.4rem; border-radius: var(--r-m); overflow: hidden; box-shadow: var(--sh-1); }
+  .map-wrap iframe { width: 100%; height: 360px; border: 0; display: block; }
+  .areas { margin-top: 1.6rem; font-size: 0.84rem; line-height: 1.7; color: var(--gray); text-align: center; }
+
+  /* FAQ */
+  .faq-wrap { max-width: 820px; margin: 3rem auto 0; border-top: 1px solid var(--border); }
+  .fitem { border-bottom: 1px solid var(--border); }
+  .fq { width: 100%; background: none; border: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 1.4rem; padding: 1.4rem 0.2rem; text-align: left; font-weight: 600; font-size: 1rem; color: var(--navy); }
+  .fq svg { width: 18px; height: 18px; fill: var(--yellow-dark); flex-shrink: 0; transition: transform .3s var(--ease); }
+  .fq.open svg { transform: rotate(180deg); }
+  .fa { max-height: 0; overflow: hidden; opacity: 0; padding: 0 2.6rem 0 0.2rem; font-size: 0.94rem; line-height: 1.75; color: var(--gray); transition: max-height .4s var(--ease), opacity .3s, padding .3s; }
+  .fa.open { max-height: 400px; opacity: 1; padding-bottom: 1.4rem; }
+
+  footer { background: var(--navy-dark); color: rgba(255,255,255,0.65); padding: 2.6rem 2.4rem; display: flex; justify-content: space-between; align-items: center; gap: 1.2rem; flex-wrap: wrap; font-size: 0.82rem; }
+  footer .fleft { display: flex; align-items: center; gap: 12px; }
+  footer img { width: 42px; height: 42px; }
+  footer a:hover { color: var(--yellow); }
+  .flinks { display: flex; gap: 1.6rem; flex-wrap: wrap; }
+
+  /* FLOATING CALL + MOBILE BAR */
+  #float-call { position: fixed; bottom: 28px; right: 28px; z-index: 900; display: flex; align-items: center; gap: 9px; background: var(--navy); color: white; padding: 0.9rem 1.2rem; border-radius: 99px; box-shadow: var(--sh-2); font-weight: 600; font-size: 0.88rem; }
+  #float-call svg { width: 16px; height: 16px; fill: var(--yellow); }
+  .sticky-bar { display: none; position: fixed; left: 0; right: 0; bottom: 0; z-index: 950; background: rgba(255,255,255,0.97); backdrop-filter: blur(10px); border-top: 1px solid var(--border); padding: 0.7rem 0.9rem calc(0.7rem + env(safe-area-inset-bottom)); gap: 0.6rem; }
+  .sb-btn { display: flex; align-items: center; justify-content: center; gap: 7px; min-height: 50px; border-radius: var(--r-s); font-size: 0.82rem; font-weight: 600; }
+  .sb-btn svg { width: 15px; height: 15px; }
+  .sb-call { width: 50px; flex-shrink: 0; background: var(--off); border: 1px solid var(--border); } .sb-call svg { fill: var(--navy); }
+  .sb-text { width: 50px; flex-shrink: 0; background: var(--off); border: 1px solid var(--border); } .sb-text svg { fill: var(--navy); }
+  .sb-book { flex: 1; background: var(--yellow); color: var(--navy-dark); font-weight: 700; } .sb-book svg { fill: var(--navy-dark); }
+
+  .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s var(--ease), transform .6s var(--ease); }
+  .reveal.visible { opacity: 1; transform: none; }
+  #inicio, #nosotros, #doctores, #tratamientos, #resenas, #agenda, #contacto, #faq { scroll-margin-top: 86px; }
+
+
+  /* ── v2: polish ── */
+  .navbar { transition: height .3s var(--ease), box-shadow .3s ease; }
+  .navbar.shrink { height: 64px; box-shadow: 0 6px 20px rgba(22,29,74,0.08); }
+  .hero h1, .hero-sub, .hero-badge, .hero-ctas, .hero-trust { animation: rise .9s var(--ease) both; }
+  .hero-sub { animation-delay: .12s; } .hero-ctas { animation-delay: .22s; } .hero-trust { animation-delay: .3s; }
+  @keyframes rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+  .hero-tag { position: absolute; right: 6%; bottom: 16%; z-index: 2; background: rgba(255,255,255,0.96); backdrop-filter: blur(8px); border-radius: var(--r-m); box-shadow: var(--sh-2); padding: 0.9rem 1.2rem; display: flex; align-items: center; gap: 12px; max-width: 320px; animation: rise 1s .45s var(--ease) both; }
+  .hero-tag svg { width: 30px; height: 30px; fill: var(--yellow-dark); flex-shrink: 0; }
+  .hero-tag strong { display: block; color: var(--navy); font-size: 0.95rem; }
+  .hero-tag span { display: block; color: var(--gray); font-size: 0.78rem; line-height: 1.4; }
+  .dcard { transition: transform .35s var(--ease), box-shadow .35s var(--ease); }
+  .dcard img { transition: transform .6s var(--ease); }
+  .dcard:hover { transform: translateY(-5px); box-shadow: var(--sh-2); }
+  .dcard:hover img { transform: scale(1.04); }
+  .dcard > div:first-of-type { overflow: hidden; }
+
+  /* letter */
+  .letter { background: var(--navy); color: white; }
+  .letter-in { max-width: 980px; margin: 0 auto; display: grid; grid-template-columns: 220px minmax(0,1fr); gap: 3.4rem; align-items: center; }
+  .letter-photo { width: 220px; height: 220px; border-radius: 50%; object-fit: cover; object-position: top; border: 6px solid var(--yellow); box-shadow: var(--sh-2); }
+  .letter .eyebrow { color: var(--yellow); }
+  .letter h2 { color: white; font-size: clamp(1.6rem, 2.6vw, 2.2rem); margin-bottom: 1.2rem; }
+  .letter p { color: rgba(255,255,255,0.86); line-height: 1.85; font-size: 1.02rem; margin-bottom: 1rem; }
+  .sign { font-family: 'Great Vibes', cursive; font-size: 2.6rem; color: var(--yellow); line-height: 1; margin-top: 1.2rem; }
+  .sign-role { font-size: 0.82rem; color: rgba(255,255,255,0.7); margin-top: 0.3rem; }
+
+  /* financing chips */
+  .finstrip { margin-top: 2.6rem; display: flex; align-items: center; justify-content: center; gap: 0.8rem 1rem; flex-wrap: wrap; padding: 1.4rem; background: var(--yellow-soft); border-radius: var(--r-l); }
+  .finstrip > span { font-weight: 600; color: var(--navy-dark); font-size: 0.92rem; margin-right: 0.4rem; }
+  .chip { background: white; border: 1px solid #EFE2A6; border-radius: 99px; padding: 0.55rem 1.1rem; font-weight: 700; font-size: 0.88rem; color: var(--navy); letter-spacing: -0.01em; }
+
+  /* reviews */
+  .rsum { display: inline-flex; align-items: center; gap: 0.7rem; margin-top: 0.4rem; background: white; border: 1px solid var(--border); border-radius: 99px; padding: 0.55rem 1.1rem; font-size: 0.88rem; font-weight: 600; color: var(--navy); }
+  .rsum .rstars { margin: 0; }
+  .rhead { display: flex; align-items: center; gap: 0.8rem; margin-top: 1.1rem; }
+  .ravatar { width: 42px; height: 42px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; flex-shrink: 0; }
+  .ravatar.a0 { background: var(--navy); color: var(--yellow); } .ravatar.a1 { background: var(--yellow); color: var(--navy-dark); }
+  .rname { margin-top: 0; }
+  .rlang { font-size: 0.72rem; font-weight: 600; color: var(--gray); background: var(--off); border-radius: 99px; padding: 0.2rem 0.6rem; margin-left: auto; }
+
+  /* booking two columns */
+  .book-wrap { max-width: 1060px; margin: 3rem auto 0; display: grid; grid-template-columns: minmax(0,0.9fr) minmax(0,1.1fr); gap: 2.4rem; align-items: stretch; }
+  .book-wrap .book { margin: 0; max-width: none; }
+  .incl { background: var(--navy); color: white; border-radius: var(--r-l); padding: 2.4rem; display: flex; flex-direction: column; }
+  .incl h3 { color: white; font-size: 1.4rem; margin-bottom: 1.4rem; }
+  .incl ul { list-style: none; display: grid; gap: 1rem; }
+  .incl li { display: flex; gap: 12px; align-items: flex-start; font-size: 0.96rem; line-height: 1.5; color: rgba(255,255,255,0.9); }
+  .incl li svg { width: 20px; height: 20px; fill: var(--yellow); flex-shrink: 0; margin-top: 1px; }
+  .incl .incl-foot { margin-top: auto; padding-top: 1.6rem; font-size: 0.86rem; color: rgba(255,255,255,0.7); }
+  .incl .incl-foot a { color: var(--yellow); font-weight: 600; }
+
+  /* map tabs */
+  .mapbox { margin-top: 2.4rem; background: white; border: 1px solid var(--border); border-radius: var(--r-l); overflow: hidden; box-shadow: var(--sh-1); }
+  .tabs { display: flex; gap: 0.4rem; padding: 0.7rem; border-bottom: 1px solid var(--border); flex-wrap: wrap; }
+  .tab { min-height: 44px; padding: 0 1.2rem; border-radius: 99px; border: 1px solid var(--border); background: white; color: var(--navy); font-weight: 600; font-size: 0.9rem; cursor: pointer; }
+  .tab[aria-selected="true"] { background: var(--navy); color: white; border-color: var(--navy); }
+  .mapbox iframe { width: 100%; height: 380px; border: 0; display: block; }
+  .ocard { cursor: pointer; transition: border-color .25s, box-shadow .25s; }
+  .ocard.on { border-color: var(--navy); box-shadow: 0 0 0 2px var(--navy); }
+
+  /* footer */
+  footer.foot { display: block; background: var(--navy-dark); color: rgba(255,255,255,0.72); padding: 4rem 2.4rem 2rem; }
+  .foot-grid { max-width: 1160px; margin: 0 auto; display: grid; grid-template-columns: minmax(0,1.3fr) repeat(3,minmax(0,1fr)); gap: 2.4rem; }
+  .foot-brand img { width: 64px; height: 64px; margin-bottom: 1rem; }
+  .foot-brand p { font-size: 0.88rem; line-height: 1.7; max-width: 300px; }
+  .foot h4 { color: white; font-size: 0.95rem; font-weight: 600; margin-bottom: 1rem; }
+  .foot ul { list-style: none; display: grid; gap: 0.55rem; font-size: 0.88rem; }
+  .foot a:hover { color: var(--yellow); }
+  .foot-office b { display: block; color: white; font-weight: 600; }
+  .foot-bottom { max-width: 1160px; margin: 3rem auto 0; padding-top: 1.4rem; border-top: 1px solid rgba(255,255,255,0.12); display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; font-size: 0.8rem; }
+
+  /* RESPONSIVE */
+  @media (max-width: 1080px) { .nav-links { gap: 1.2rem; } .nav-links a { font-size: 0.8rem; } .docs { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+  @media (max-width: 960px) {
+    .navbar { padding: 0 1.2rem; height: 70px; }
+    .nav-logo img { height: 46px; width: 46px; }
+    .nav-links { display: none; }
+    .nav-links.open { display: flex; flex-direction: column; position: absolute; top: 100%; left: 0; right: 0; background: white; padding: 1.4rem 1.5rem; gap: 1.2rem; box-shadow: var(--sh-1); }
+    .nav-links.open a { font-size: 1rem; }
+    .nav-burger { display: flex; }
+    .nav-cta { display: none; }
+    .hero { min-height: 0; }
+    .hero { flex-direction: column; align-items: stretch; }
+    .hero-photo { position: relative; order: 2; width: 100%; height: 400px; background-position: 72% 20%; background-size: cover; }
+    .hero-fade { display: none; }
+    .hero-fade { background: linear-gradient(180deg, rgba(255,255,255,0.97) 0%, rgba(255,255,255,0.93) 60%, rgba(255,255,255,0.8) 100%); }
+    .hero-inner { padding: 2.6rem 1.4rem 2.4rem; text-align: center; }
+    .hero-inner > * { max-width: 100%; margin-left: auto; margin-right: auto; }
+    .hero-ctas, .hero-trust { justify-content: center; }
+    .vstrip { padding: 0 1.4rem; } .vstrip-inner { grid-template-columns: 1fr; border-top: none; }
+    .vcard, .vcard + .vcard { padding: 1.6rem 0; border-left: none; border-top: 1px solid var(--border); }
+    .about-grid, .why-grid { grid-template-columns: 1fr; gap: 3.4rem; }
+    .about-badge { left: 12px; top: -18px; } .about-award { right: 10px; }
+    .counters-in { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 2.4rem 1rem; }
+    .counters-in > div + div { border-left: none; }
+    .offers, .svc-grid, .rgrid, .ogrid { grid-template-columns: 1fr; }
+    .proc-grid { grid-template-columns: 1fr; gap: 2.4rem; } .proc-grid::before { display: none; }
+    #float-call { display: none; }
+    .hero-tag { right: 1rem; bottom: 1rem; left: auto; max-width: 270px; padding: 0.75rem 1rem; }
+    .letter-in { grid-template-columns: 1fr; text-align: center; gap: 2rem; }
+    .letter-photo { margin: 0 auto; width: 170px; height: 170px; }
+    .book-wrap { grid-template-columns: 1fr; }
+    .foot-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    .sticky-bar { display: flex; }
+    body { padding-bottom: 78px; }
+  }
+  @media (min-width: 621px) and (max-width: 960px) { .svc-grid, .rgrid, .ogrid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+  @media (max-width: 640px) {
+    .sec { padding: 4.4rem 1.3rem; }
+    .topbar { font-size: 0.76rem; }
+    .lang { padding: 0 0.7rem; }
+    .nav-logo span { display: none; }
+    .docs, .mini-grid, .checklist, .fg { grid-template-columns: 1fr; }
+    .book { padding: 1.6rem 1.2rem; }
+    .offer { min-height: 440px; }
+    .mapbox iframe { height: 280px; }
+    .foot-grid { grid-template-columns: 1fr; }
+    .incl { padding: 1.8rem 1.4rem; }
+    footer { flex-direction: column; text-align: center; }
+    .flinks { justify-content: center; }
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar"><span class="t" data-es="Consulta gratis de implantes e Invisalign · Hablamos español · &lt;a href=&quot;tel:+19099221400&quot;&gt;Llama al (909) 922-1400&lt;/a&gt;">Free implant &amp; Invisalign consultation · Se habla español · <a href="tel:+19099221400">Call (909) 922-1400</a></span></div>
+
+<nav class="navbar" id="navbar">
+  <a class="nav-logo" href="#inicio"><img src="assets/logo.png" alt="Esparza Dentistry" /><span>Esparza Dentistry<small>Ontario · Chino · Rialto</small></span></a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#tratamientos"><span class="t" data-es="Tratamientos">Treatments</span></a></li>
+    <li><a href="#doctores"><span class="t" data-es="Doctores">Our Doctors</span></a></li>
+    <li><a href="#resenas"><span class="t" data-es="Reseñas">Reviews</span></a></li>
+    <li><a href="#contacto"><span class="t" data-es="Clínicas">Locations</span></a></li>
+    <li><a href="#faq"><span class="t" data-es="Preguntas">FAQ</span></a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="lang" id="langBtn" type="button" aria-label="Cambiar a español / Switch to English"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm6.9 6h-3a15.7 15.7 0 00-1.4-4A8 8 0 0118.9 8zM12 4c.8 1.2 1.5 2.5 1.9 4h-3.8c.4-1.5 1.1-2.8 1.9-4zM4.3 14a8.2 8.2 0 010-4h3.4a16.5 16.5 0 000 4H4.3zm.8 2h3a15.7 15.7 0 001.4 4A8 8 0 015.1 16zm3-8h-3a8 8 0 014.4-4c-.6 1.2-1.1 2.6-1.4 4zM12 20c-.8-1.2-1.5-2.5-1.9-4h3.8c-.4 1.5-1.1 2.8-1.9 4zm2.3-6H9.7a14.7 14.7 0 010-4h4.6a14.7 14.7 0 010 4zm.2 6c.6-1.2 1.1-2.6 1.4-4h3a8 8 0 01-4.4 4zm1.8-6a16.5 16.5 0 000-4h3.4a8.2 8.2 0 010 4h-3.4z"/></svg><span id="langLbl">Español</span></button>
+    <a href="#agenda" class="nav-cta"><svg viewBox="0 0 24 24"><path d="M7 2a1 1 0 011 1v1h8V3a1 1 0 112 0v1h1a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V6a2 2 0 012-2h1V3a1 1 0 011-1zm13 8H4v10h16V10zM7 13h3v3H7v-3z"/></svg><span class="t" data-es="Consulta gratis">Free Consultation</span></a>
+    <button class="nav-burger" id="navBurger" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero-photo"><div class="hero-tag"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 00-4 12.7V22l4-2 4 2v-7.3A7 7 0 0012 2zm0 2a5 5 0 110 10 5 5 0 010-10z"/></svg><div><strong>Dr. Blanca Esparza</strong><span><span class="t" data-es="Cofundadora · Mujer del Año 2013">Co-founder · Woman of the Year 2013</span></span></div></div></div><div class="hero-fade"></div>
+  <div class="hero-inner">
+    <div class="hero-badge"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm6.9 6h-3a15.7 15.7 0 00-1.4-4A8 8 0 0118.9 8zM12 4c.8 1.2 1.5 2.5 1.9 4h-3.8c.4-1.5 1.1-2.8 1.9-4zM4.3 14a8.2 8.2 0 010-4h3.4a16.5 16.5 0 000 4H4.3zm.8 2h3a15.7 15.7 0 001.4 4A8 8 0 015.1 16zm3-8h-3a8 8 0 014.4-4c-.6 1.2-1.1 2.6-1.4 4zM12 20c-.8-1.2-1.5-2.5-1.9-4h3.8c-.4 1.5-1.1 2.8-1.9 4zm2.3-6H9.7a14.7 14.7 0 010-4h4.6a14.7 14.7 0 010 4zm.2 6c.6-1.2 1.1-2.6 1.4-4h3a8 8 0 01-4.4 4zm1.8-6a16.5 16.5 0 000-4h3.4a8.2 8.2 0 010 4h-3.4z"/></svg><span class="t" data-es="Hablamos español · Clínica familiar desde 1996">Se habla español · Family practice since 1996</span></div>
+    <h1><span class="t" data-es="Implantes dentales e Invisalign para que &lt;em&gt;vuelvas a sonreír&lt;/em&gt;">Dental implants &amp; Invisalign for a smile you <em>love again</em></span></h1>
+    <p class="hero-sub"><span class="t" data-es="Reemplaza dientes perdidos, fija tu dentadura o endereza tu sonrisa con una familia de dentistas que lleva más de 25 años cuidando al Inland Empire.">Replace missing teeth, secure loose dentures or straighten your smile with a family of dentists who has cared for the Inland Empire for over 25 years.</span></p>
+    <div class="hero-ctas">
+      <a href="#agenda" class="btn-yellow"><svg viewBox="0 0 24 24"><path d="M7 2a1 1 0 011 1v1h8V3a1 1 0 112 0v1h1a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V6a2 2 0 012-2h1V3a1 1 0 011-1zm13 8H4v10h16V10zM7 13h3v3H7v-3z"/></svg><span class="t" data-es="Agendar mi consulta gratis">Book my free consultation</span></a>
+      <a href="tel:+19099221400" class="btn-ghost"><svg viewBox="0 0 512 512"><path d="M164.9 24.6c-7.7-18.6-28-28.5-47.4-23.2l-88 24C12.1 30.2 0 46 0 64C0 311.4 200.6 512 448 512c18 0 33.8-12.1 38.6-29.5l24-88c5.3-19.4-4.6-39.7-23.2-47.4l-96-40c-16.3-6.8-35.2-2.1-46.3 11.6l-40.4 49.3c-68.9-32.6-124.5-88.2-157.1-157.1l49.3-40.4c13.7-11.2 18.4-30 11.6-46.3l-40-96z"/></svg>(909) 922-1400</a>
+    </div>
+    <div class="hero-trust">
+      <span><svg viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-8 8a1 1 0 01-1.4 0l-4-4a1 1 0 011.4-1.4L8 12.6l7.3-7.3a1 1 0 011.4 0z"/></svg><span class="t" data-es="Consulta gratis">Free consultation</span></span>
+      <span><svg viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-8 8a1 1 0 01-1.4 0l-4-4a1 1 0 011.4-1.4L8 12.6l7.3-7.3a1 1 0 011.4 0z"/></svg><span class="t" data-es="Financiamiento mensual">Monthly financing</span></span>
+      <span><svg viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-8 8a1 1 0 01-1.4 0l-4-4a1 1 0 011.4-1.4L8 12.6l7.3-7.3a1 1 0 011.4 0z"/></svg><span class="t" data-es="3 clínicas">3 offices</span></span>
+    </div>
+  </div>
+</section>
+
+<!-- VALUE STRIP -->
+<div class="vstrip"><div class="vstrip-inner">
+  <div class="vcard reveal"><div class="vicon"><svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-10-9.3C.4 8.4 2.3 4 6.4 4c2.2 0 3.6 1.2 4.6 2.6C12 5.2 13.4 4 15.6 4c4.1 0 6 4.4 4.4 7.7C19.5 16.4 12 21 12 21z"/></svg></div><div><div class="vtitle"><span class="t" data-es="Te tratamos como familia">We treat you like family</span></div><div class="vdesc"><span class="t" data-es="Una clínica familiar: cuatro dentistas de la misma familia cuidando a la tuya.">A family-owned practice: four dentists from the same family caring for yours.</span></div></div></div>
+  <div class="vcard reveal"><div class="vicon"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm6.9 6h-3a15.7 15.7 0 00-1.4-4A8 8 0 0118.9 8zM12 4c.8 1.2 1.5 2.5 1.9 4h-3.8c.4-1.5 1.1-2.8 1.9-4zM4.3 14a8.2 8.2 0 010-4h3.4a16.5 16.5 0 000 4H4.3zm.8 2h3a15.7 15.7 0 001.4 4A8 8 0 015.1 16zm3-8h-3a8 8 0 014.4-4c-.6 1.2-1.1 2.6-1.4 4zM12 20c-.8-1.2-1.5-2.5-1.9-4h3.8c-.4 1.5-1.1 2.8-1.9 4zm2.3-6H9.7a14.7 14.7 0 010-4h4.6a14.7 14.7 0 010 4zm.2 6c.6-1.2 1.1-2.6 1.4-4h3a8 8 0 01-4.4 4zm1.8-6a16.5 16.5 0 000-4h3.4a8.2 8.2 0 010 4h-3.4z"/></svg></div><div><div class="vtitle"><span class="t" data-es="Equipo totalmente bilingüe">Fully bilingual team</span></div><div class="vdesc"><span class="t" data-es="Te explicamos todo en el idioma en el que te sientas más cómodo, español o inglés.">We explain everything in the language you feel most comfortable with, English or Spanish.</span></div></div></div>
+  <div class="vcard reveal"><div class="vicon"><svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v3H2V6a1 1 0 0 1 1-1zM2 11h20v7a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1v-7zm3 4v2h5v-2H5z"/></svg></div><div><div class="vtitle"><span class="t" data-es="Accesible para todos">Affordable for everyone</span></div><div class="vdesc"><span class="t" data-es="Divide tu tratamiento en pagos mensuales con CareCredit, Sunbit, Proceed y Cherry.">Split your treatment into monthly payments with CareCredit, Sunbit, Proceed and Cherry.</span></div></div></div>
+</div></div>
+
+<!-- ABOUT -->
+<section class="sec" id="nosotros">
+  <div class="sec-in about-grid">
+    <div class="about-imgs reveal">
+      <img class="about-main" src="assets/equipo.jpg" alt="Dr. Oscar Esparza, Dr. Blanca Esparza, Dr. Bianca Esparza and Dr. Jon Stuart" loading="lazy" />
+      <div class="about-badge"><b>25+</b><span><span class="t" data-es="años cuidando&lt;br&gt;a la comunidad">years caring for<br>the community</span></span></div>
+      <div class="about-award"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 00-4 12.7V22l4-2 4 2v-7.3A7 7 0 0012 2zm0 2a5 5 0 110 10 5 5 0 010-10z"/></svg><div><strong><span class="t" data-es="Mujer del Año 2013">Woman of the Year 2013</span></strong><small><span class="t" data-es="Dra. Blanca Esparza · National Association of Professional Women">Dr. Blanca Esparza · National Association of Professional Women</span></small></div></div>
+    </div>
+    <div>
+      <div class="eyebrow"><span class="t" data-es="Quiénes somos">About us</span></div>
+      <h2 class="sec-title"><span class="t" data-es="Una familia de dentistas cuidando a la tuya">A family of dentists caring for yours</span></h2>
+      <p class="sec-body"><span class="t" data-es="El Dr. Oscar y la Dra. Blanca Esparza se graduaron de la Facultad de Odontología de la Universidad de Durango, México, en 1984 y abrieron su propia clínica en Ontario, California, en 1996. Hoy, junto con su hija la Dra. Bianca Esparza y su esposo el Dr. Jon Stuart, atienden a la comunidad de habla hispana e inglesa de Ontario, Chino y Rialto.">Dr. Oscar and Dr. Blanca Esparza graduated from the School of Dentistry of the University of Durango, Mexico, in 1984 and opened their own practice in Ontario, California, in 1996. Today, together with their daughter Dr. Bianca Esparza and her husband Dr. Jon Stuart, they care for the English and Spanish speaking community of Ontario, Chino and Rialto.</span></p>
+      <div class="mini-grid">
+        <div class="mini reveal"><div class="mini-t"><span class="t" data-es="Expertos en implantes">Implant specialists</span></div><div class="mini-d"><span class="t" data-es="Implantes tradicionales, mini implantes y dentaduras fijas.">Traditional implants, mini implants and snap-in dentures.</span></div></div>
+        <div class="mini reveal"><div class="mini-t"><span class="t" data-es="Invisalign">Invisalign</span></div><div class="mini-d"><span class="t" data-es="Endereza tus dientes con alineadores transparentes y removibles.">Straighten your teeth with clear, removable aligners.</span></div></div>
+        <div class="mini reveal"><div class="mini-t"><span class="t" data-es="3 clínicas cerca de ti">3 convenient offices</span></div><div class="mini-d"><span class="t" data-es="Ontario, Chino y Rialto.">Ontario, Chino and Rialto.</span></div></div>
+        <div class="mini reveal"><div class="mini-t"><span class="t" data-es="Pagos flexibles">Flexible payments</span></div><div class="mini-d"><span class="t" data-es="Opciones de financiamiento mensual para cada presupuesto.">Monthly financing options for every budget.</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LETTER FROM DR. BLANCA -->
+<section class="sec letter">
+  <div class="letter-in">
+    <img class="letter-photo reveal" src="assets/dra-blanca.jpg" alt="Dr. Blanca Esparza" loading="lazy" />
+    <div>
+      <div class="eyebrow"><span class="t" data-es="Un mensaje de la Dra. Blanca">A message from Dr. Blanca</span></div>
+      <h2><span class="t" data-es="“Tratamos a cada paciente como parte de nuestra familia”">“We treat every patient as part of our family”</span></h2>
+      <p><span class="t" data-es="Oscar y yo nos graduamos de odontología en Durango, México, en 1984. En 1996 abrimos nuestra propia clínica aquí en Ontario con una meta: que cada paciente que cruzara nuestra puerta se sintiera como en casa.">Oscar and I graduated from dental school in Durango, Mexico, in 1984. In 1996 we opened our own practice here in Ontario with one goal: that every patient who walked through our door would feel at home.</span></p>
+      <p><span class="t" data-es="Hoy nuestra hija Bianca y su esposo Jon son parte del equipo, y seguimos trabajando igual: te escuchamos, te explicamos cada opción con claridad, en español o en inglés, y te cuidamos como si fueras de la familia. Si te faltan dientes, tu dentadura se mueve o quieres una sonrisa más derecha, nos encantaría conocerte.">Today our daughter Bianca and her husband Jon are part of the team, and we still work the same way: we listen, we explain every option clearly, in English or Spanish, and we care for you as if you were family. If you are missing teeth, struggle with loose dentures or want a straighter smile, we would love to meet you.</span></p>
+      <div class="sign">Blanca Esparza</div>
+      <div class="sign-role"><span class="t" data-es="Dra. Blanca Esparza · Cofundadora de Esparza Dentistry">Dr. Blanca Esparza · Co-founder of Esparza Dentistry</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- DOCTORS -->
+<section class="sec" id="doctores">
+  <div class="sec-in">
+    <div class="sec-head"><div class="eyebrow"><span class="t" data-es="Nuestros doctores">Our doctors</span></div><h2 class="sec-title"><span class="t" data-es="Cuatro dentistas, una familia">Four dentists, one family</span></h2></div>
+    <div class="docs">
+      <div class="dcard reveal"><img src="assets/dra-blanca.jpg" alt="Dr. Blanca Esparza" loading="lazy" /><div class="dbody"><div class="doc-name">Dr. Blanca Esparza</div><div class="drole"><span class="t" data-es="Cofundadora">Co-founder</span></div><p><span class="t" data-es="Universidad de Durango, 1984. Atiende en Ontario desde 1996. Mujer del Año 2013 por la National Association of Professional Women.">University of Durango, 1984. Practicing in Ontario since 1996. Woman of the Year 2013 by the National Association of Professional Women.</span></p></div></div>
+      <div class="dcard reveal"><img src="assets/dr-oscar.jpg" alt="Dr. Oscar Esparza" loading="lazy" /><div class="dbody"><div class="doc-name">Dr. Oscar Esparza</div><div class="drole"><span class="t" data-es="Cofundador">Co-founder</span></div><p><span class="t" data-es="Universidad de Durango, 1984. Más de 25 años haciendo odontología estética, restaurativa y de implantes en Ontario.">University of Durango, 1984. Over 25 years providing cosmetic, restorative and implant dentistry in Ontario.</span></p></div></div>
+      <div class="dcard reveal"><img src="assets/dra-bianca.jpg" alt="Dr. Bianca Esparza" loading="lazy" /><div class="dbody"><div class="doc-name">Dr. Bianca Esparza</div><div class="drole"><span class="t" data-es="Dentista desde 2017">Dentist since 2017</span></div><p><span class="t" data-es="Se unió a la clínica familiar en 2017 y continúa la tradición Esparza de tratar a cada paciente como familia.">Joined the family practice in 2017, continuing the Esparza tradition of caring for every patient like family.</span></p></div></div>
+      <div class="dcard reveal"><img src="assets/dr-jon.jpg" alt="Dr. Jon Stuart" loading="lazy" /><div class="dbody"><div class="doc-name">Dr. Jon Stuart</div><div class="drole"><span class="t" data-es="Dentista desde 2018">Dentist since 2018</span></div><p><span class="t" data-es="Se unió al equipo en 2018 para llevar odontología de calidad a más familias de Ontario, Chino y Rialto.">Joined the team in 2018 to help bring quality dentistry to more families in Ontario, Chino and Rialto.</span></p></div></div>
+    </div>
+    <p class="doc-quote"><span class="t" data-es="“Nos esforzamos por tratar a cada paciente como si fuera parte de esta maravillosa familia.”">“We strive to treat all of our patients as if they are part of this wonderful family.”</span></p>
+  </div>
+</section>
+
+<!-- COUNTERS -->
+<div class="counters"><div class="counters-in">
+  <div><div class="cnt-num" data-to="25" data-suf="+">25+</div><div class="cnt-lbl"><span class="t" data-es="Años en Ontario">Years in Ontario</span></div></div>
+  <div><div class="cnt-num" data-to="4" data-suf="">4</div><div class="cnt-lbl"><span class="t" data-es="Dentistas de la familia">Family dentists</span></div></div>
+  <div><div class="cnt-num" data-to="3" data-suf="">3</div><div class="cnt-lbl"><span class="t" data-es="Clínicas en el Inland Empire">Offices in the Inland Empire</span></div></div>
+  <div><div class="cnt-num" data-to="2" data-suf="">2</div><div class="cnt-lbl"><span class="t" data-es="Idiomas: español e inglés">Languages: English &amp; Spanish</span></div></div>
+</div></div>
+
+<!-- MAIN OFFERS + SERVICES -->
+<section class="sec" id="tratamientos">
+  <div class="sec-in">
+    <div class="sec-head"><div class="eyebrow"><span class="t" data-es="Nuestras especialidades">Our specialties</span></div><h2 class="sec-title"><span class="t" data-es="¿Te faltan dientes o los tienes chuecos? Tenemos la solución">Missing teeth or crooked teeth? We have the solution</span></h2></div>
+    <div class="offers">
+      <div class="offer reveal"><div class="offer-bg" style="background-image:url('assets/implantes-grande.jpg')"></div><div class="offer-body">
+        <span class="offer-tag"><span class="t" data-es="Consulta de implantes gratis">Free implant consultation</span></span>
+        <h3><span class="t" data-es="Implantes y mini implantes">Dental &amp; Mini Implants</span></h3>
+        <ul><li><svg viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-8 8a1 1 0 01-1.4 0l-4-4a1 1 0 011.4-1.4L8 12.6l7.3-7.3a1 1 0 011.4 0z"/></svg><span class="t" data-es="Reemplaza un diente o toda la arcada">Replace one tooth or a full arch</span></li><li><svg viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-8 8a1 1 0 01-1.4 0l-4-4a1 1 0 011.4-1.4L8 12.6l7.3-7.3a1 1 0 011.4 0z"/></svg><span class="t" data-es="Tu dentadura deja de moverse">Stop loose dentures from moving</span></li><li><svg viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-8 8a1 1 0 01-1.4 0l-4-4a1 1 0 011.4-1.4L8 12.6l7.3-7.3a1 1 0 011.4 0z"/></svg><span class="t" data-es="Mini implantes: menos invasivos, recuperación más rápida">Mini implants: less invasive, faster healing</span></li></ul>
+        <a href="#agenda" class="btn-yellow"><svg viewBox="0 0 24 24"><path d="M7 2a1 1 0 011 1v1h8V3a1 1 0 112 0v1h1a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V6a2 2 0 012-2h1V3a1 1 0 011-1zm13 8H4v10h16V10zM7 13h3v3H7v-3z"/></svg><span class="t" data-es="Quiero mi consulta gratis">I want my free consultation</span></a>
+      </div></div>
+      <div class="offer reveal"><div class="offer-bg" style="background-image:url('assets/invisalign-grande.jpg')"></div><div class="offer-body">
+        <span class="offer-tag"><span class="t" data-es="Consulta de Invisalign gratis">Free Invisalign consultation</span></span>
+        <h3><span class="t" data-es="Alineadores Invisalign">Invisalign Clear Aligners</span></h3>
+        <ul><li><svg viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-8 8a1 1 0 01-1.4 0l-4-4a1 1 0 011.4-1.4L8 12.6l7.3-7.3a1 1 0 011.4 0z"/></svg><span class="t" data-es="Prácticamente invisibles, sin alambres">Practically invisible, no metal wires</span></li><li><svg viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-8 8a1 1 0 01-1.4 0l-4-4a1 1 0 011.4-1.4L8 12.6l7.3-7.3a1 1 0 011.4 0z"/></svg><span class="t" data-es="Removibles: come lo que quieras">Removable: eat whatever you want</span></li><li><svg viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-8 8a1 1 0 01-1.4 0l-4-4a1 1 0 011.4-1.4L8 12.6l7.3-7.3a1 1 0 011.4 0z"/></svg><span class="t" data-es="Más fácil cepillarte y usar hilo dental">Easier brushing and flossing</span></li></ul>
+        <a href="#agenda" class="btn-yellow"><svg viewBox="0 0 24 24"><path d="M7 2a1 1 0 011 1v1h8V3a1 1 0 112 0v1h1a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V6a2 2 0 012-2h1V3a1 1 0 011-1zm13 8H4v10h16V10zM7 13h3v3H7v-3z"/></svg><span class="t" data-es="Quiero mi consulta gratis">I want my free consultation</span></a>
+      </div></div>
+    </div>
+    <div class="svc-grid">
+<div class="scard"><div class="scard-img" style="background-image:url('assets/svc-implantes.jpg')"></div>
+  <div class="scard-body"><div class="stag"><span class="t" data-es="Solución permanente">Permanent solution</span></div><div class="sname"><span class="t" data-es="Implantes dentales">Dental Implants</span></div><div class="sdesc"><span class="t" data-es="Reemplaza un diente o toda la arcada con implantes que se ven, se sienten y funcionan como tus dientes naturales.">Replace one tooth or a full arch with implants that look, feel and work like your natural teeth.</span></div>
+  <a href="#agenda" class="btn-line" data-treat="Dental implants"><svg viewBox="0 0 24 24"><path d="M7 2a1 1 0 011 1v1h8V3a1 1 0 112 0v1h1a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V6a2 2 0 012-2h1V3a1 1 0 011-1zm13 8H4v10h16V10zM7 13h3v3H7v-3z"/></svg><span class="t" data-es="Preguntar por este tratamiento">Ask about this treatment</span></a></div></div>
+<div class="scard"><div class="scard-img" style="background-image:url('assets/svc-mini-implantes.jpg')"></div>
+  <div class="scard-body"><div class="stag"><span class="t" data-es="Menos invasivo">Less invasive</span></div><div class="sname"><span class="t" data-es="Mini implantes dentales">Mini Dental Implants</span></div><div class="sdesc"><span class="t" data-es="Mínimamente invasivos: se colocan con anestesia local, normalmente sin cortes ni puntos, y en muchos casos puedes comer el mismo día. Ideales para fijar dentaduras flojas.">Minimally invasive: placed with local anesthesia, usually without cuts or stitches, and in many cases you can eat the same day. Ideal to secure loose dentures.</span></div>
+  <a href="#agenda" class="btn-line" data-treat="Mini implants / loose dentures"><svg viewBox="0 0 24 24"><path d="M7 2a1 1 0 011 1v1h8V3a1 1 0 112 0v1h1a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V6a2 2 0 012-2h1V3a1 1 0 011-1zm13 8H4v10h16V10zM7 13h3v3H7v-3z"/></svg><span class="t" data-es="¿Soy candidato?">Am I a candidate?</span></a></div></div>
+<div class="scard"><div class="scard-img" style="background-image:url('assets/svc-invisalign.jpg')"></div>
+  <div class="scard-body"><div class="stag"><span class="t" data-es="Endereza sin que se note">Straighten discreetly</span></div><div class="sname"><span class="t" data-es="Alineadores Invisalign">Invisalign Clear Aligners</span></div><div class="sdesc"><span class="t" data-es="Alineadores removibles y prácticamente invisibles. Come lo que quieras, cepíllate normal y endereza tu sonrisa sin metal.">Practically invisible, removable aligners. Eat what you like, brush normally and straighten your smile without metal.</span></div>
+  <a href="#agenda" class="btn-line" data-treat="Invisalign"><svg viewBox="0 0 24 24"><path d="M7 2a1 1 0 011 1v1h8V3a1 1 0 112 0v1h1a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V6a2 2 0 012-2h1V3a1 1 0 011-1zm13 8H4v10h16V10zM7 13h3v3H7v-3z"/></svg><span class="t" data-es="Preguntar por este tratamiento">Ask about this treatment</span></a></div></div>
+<div class="scard"><div class="scard-img" style="background-image:url('assets/svc-dentaduras.jpg')"></div>
+  <div class="scard-body"><div class="stag"><span class="t" data-es="Vuelve a sonreír">Smile again</span></div><div class="sname"><span class="t" data-es="Dentaduras y dentaduras fijas">Dentures & Snap-In Dentures</span></div><div class="sdesc"><span class="t" data-es="Dentaduras cómodas, o dentaduras sujetas con implantes para que no se muevan al comer o hablar.">Comfortable dentures, or snap-in dentures held by implants so they stop moving when you eat or talk.</span></div>
+  <a href="#agenda" class="btn-line" data-treat="Mini implants / loose dentures"><svg viewBox="0 0 24 24"><path d="M7 2a1 1 0 011 1v1h8V3a1 1 0 112 0v1h1a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V6a2 2 0 012-2h1V3a1 1 0 011-1zm13 8H4v10h16V10zM7 13h3v3H7v-3z"/></svg><span class="t" data-es="Preguntar por dentaduras">Ask about dentures</span></a></div></div>
+<div class="scard"><div class="scard-img" style="background-image:url('assets/svc-coronas.jpg')"></div>
+  <div class="scard-body"><div class="stag"><span class="t" data-es="Aspecto natural">Natural look</span></div><div class="sname"><span class="t" data-es="Coronas, puentes y carillas">Crowns, Bridges & Veneers</span></div><div class="sdesc"><span class="t" data-es="Restaura dientes rotos o perdidos y diseña una sonrisa más pareja y luminosa con restauraciones de porcelana.">Restore broken or missing teeth and design a brighter, more even smile with porcelain restorations.</span></div>
+  <a href="#agenda" class="btn-line" data-treat="Other treatment"><svg viewBox="0 0 24 24"><path d="M7 2a1 1 0 011 1v1h8V3a1 1 0 112 0v1h1a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V6a2 2 0 012-2h1V3a1 1 0 011-1zm13 8H4v10h16V10zM7 13h3v3H7v-3z"/></svg><span class="t" data-es="Preguntar por este tratamiento">Ask about this treatment</span></a></div></div>
+<div class="scard"><div class="scard-img" style="background-image:url('assets/svc-familiar.jpg')"></div>
+  <div class="scard-body"><div class="stag"><span class="t" data-es="Atención completa">Complete care</span></div><div class="sname"><span class="t" data-es="Odontología general y familiar">General & Family Dentistry</span></div><div class="sdesc"><span class="t" data-es="Resinas, endodoncias, extracciones, brackets, guardas nocturnas y revisión de cáncer oral para toda la familia.">Fillings, root canals, extractions, braces, night guards and oral cancer screening for the whole family.</span></div>
+  <a href="#agenda" class="btn-line" data-treat="Other treatment"><svg viewBox="0 0 24 24"><path d="M7 2a1 1 0 011 1v1h8V3a1 1 0 112 0v1h1a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V6a2 2 0 012-2h1V3a1 1 0 011-1zm13 8H4v10h16V10zM7 13h3v3H7v-3z"/></svg><span class="t" data-es="Agendar visita">Book a visit</span></a></div></div>
+    </div>
+    <div class="finstrip reveal"><span><span class="t" data-es="Paga en mensualidades con:">Pay monthly with:</span></span><b class="chip">CareCredit</b><b class="chip">Sunbit</b><b class="chip">Proceed Finance</b><b class="chip">Cherry</b></div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="sec" style="padding-top:0">
+  <div class="sec-in why-grid">
+    <div class="why-img reveal"><img src="assets/clinica-interior.jpg" alt="Modern treatment room" loading="lazy" /></div>
+    <div>
+      <div class="eyebrow"><span class="t" data-es="¿Por qué Esparza Dentistry?">Why Esparza Dentistry</span></div>
+      <h2 class="sec-title"><span class="t" data-es="Odontología de calidad para toda la comunidad">Quality dentistry for every member of the community</span></h2>
+      <p class="sec-body"><span class="t" data-es="Trabajamos para que cada familia pueda acceder al tratamiento que necesita, sin importar su situación económica, con explicaciones claras y sin presión.">We work hard so every family can access the treatment they need, regardless of their financial situation, with clear explanations and no pressure.</span></p>
+      <ul class="checklist">
+        <li><svg viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-8 8a1 1 0 01-1.4 0l-4-4a1 1 0 011.4-1.4L8 12.6l7.3-7.3a1 1 0 011.4 0z"/></svg><span class="t" data-es="Consulta de implantes e Invisalign gratis">Free implant &amp; Invisalign consultation</span></li>
+        <li><svg viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-8 8a1 1 0 01-1.4 0l-4-4a1 1 0 011.4-1.4L8 12.6l7.3-7.3a1 1 0 011.4 0z"/></svg><span class="t" data-es="Más de 25 años de experiencia">Over 25 years of experience</span></li>
+        <li><svg viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-8 8a1 1 0 01-1.4 0l-4-4a1 1 0 011.4-1.4L8 12.6l7.3-7.3a1 1 0 011.4 0z"/></svg><span class="t" data-es="Doctores y personal bilingüe">Bilingual doctors and staff</span></li>
+        <li><svg viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-8 8a1 1 0 01-1.4 0l-4-4a1 1 0 011.4-1.4L8 12.6l7.3-7.3a1 1 0 011.4 0z"/></svg><span class="t" data-es="Financiamiento mensual disponible">Monthly financing available</span></li>
+        <li><svg viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-8 8a1 1 0 01-1.4 0l-4-4a1 1 0 011.4-1.4L8 12.6l7.3-7.3a1 1 0 011.4 0z"/></svg><span class="t" data-es="3 clínicas cerca de ti">3 offices close to you</span></li>
+        <li><svg viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-8 8a1 1 0 01-1.4 0l-4-4a1 1 0 011.4-1.4L8 12.6l7.3-7.3a1 1 0 011.4 0z"/></svg><span class="t" data-es="Tratamiento para toda la familia">Treatment for the whole family</span></li>
+      </ul>
+      <div class="fin"><b><span class="t" data-es="Financiamiento disponible">Financing available</span></b><span class="t" data-es="CareCredit · Sunbit · Proceed Finance · Cherry. Divide tu tratamiento en pagos mensuales cómodos.">CareCredit · Sunbit · Proceed Finance · Cherry. Split your treatment into comfortable monthly payments.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="sec" id="resenas">
+  <div class="sec-in">
+    <div class="sec-head"><div class="eyebrow"><span class="t" data-es="Pacientes reales">Real patients</span></div><h2 class="sec-title"><span class="t" data-es="Lo que dicen nuestros pacientes">What our patients say</span></h2><div class="rsum"><span class="rstars"><svg viewBox="0 0 24 24"><path d="M12 2.2l2.95 6.06 6.65.92-4.82 4.66 1.16 6.6L12 17.3l-5.94 3.14 1.16-6.6L2.4 9.18l6.65-.92L12 2.2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.2l2.95 6.06 6.65.92-4.82 4.66 1.16 6.6L12 17.3l-5.94 3.14 1.16-6.6L2.4 9.18l6.65-.92L12 2.2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.2l2.95 6.06 6.65.92-4.82 4.66 1.16 6.6L12 17.3l-5.94 3.14 1.16-6.6L2.4 9.18l6.65-.92L12 2.2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.2l2.95 6.06 6.65.92-4.82 4.66 1.16 6.6L12 17.3l-5.94 3.14 1.16-6.6L2.4 9.18l6.65-.92L12 2.2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.2l2.95 6.06 6.65.92-4.82 4.66 1.16 6.6L12 17.3l-5.94 3.14 1.16-6.6L2.4 9.18l6.65-.92L12 2.2z"/></svg></span><span class="t" data-es="Reseñas de 5 estrellas en español e inglés">5-star reviews in English and Spanish</span></div></div>
+    <div class="rgrid">
+<div class="rcard reveal"><div class="rstars"><svg viewBox="0 0 24 24"><path d="M12 2.2l2.95 6.06 6.65.92-4.82 4.66 1.16 6.6L12 17.3l-5.94 3.14 1.16-6.6L2.4 9.18l6.65-.92L12 2.2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.2l2.95 6.06 6.65.92-4.82 4.66 1.16 6.6L12 17.3l-5.94 3.14 1.16-6.6L2.4 9.18l6.65-.92L12 2.2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.2l2.95 6.06 6.65.92-4.82 4.66 1.16 6.6L12 17.3l-5.94 3.14 1.16-6.6L2.4 9.18l6.65-.92L12 2.2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.2l2.95 6.06 6.65.92-4.82 4.66 1.16 6.6L12 17.3l-5.94 3.14 1.16-6.6L2.4 9.18l6.65-.92L12 2.2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.2l2.95 6.06 6.65.92-4.82 4.66 1.16 6.6L12 17.3l-5.94 3.14 1.16-6.6L2.4 9.18l6.65-.92L12 2.2z"/></svg></div><p class="rtext">&ldquo;I definitely recommend Dr. Esparza and his team. They are amazing, they treat you like family, very professional and kind.&rdquo;</p><div class="rhead"><div class="ravatar a0">M</div><div class="rname">Martha R.</div><span class="rlang">English</span></div></div>
+<div class="rcard reveal"><div class="rstars"><svg viewBox="0 0 24 24"><path d="M12 2.2l2.95 6.06 6.65.92-4.82 4.66 1.16 6.6L12 17.3l-5.94 3.14 1.16-6.6L2.4 9.18l6.65-.92L12 2.2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.2l2.95 6.06 6.65.92-4.82 4.66 1.16 6.6L12 17.3l-5.94 3.14 1.16-6.6L2.4 9.18l6.65-.92L12 2.2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.2l2.95 6.06 6.65.92-4.82 4.66 1.16 6.6L12 17.3l-5.94 3.14 1.16-6.6L2.4 9.18l6.65-.92L12 2.2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.2l2.95 6.06 6.65.92-4.82 4.66 1.16 6.6L12 17.3l-5.94 3.14 1.16-6.6L2.4 9.18l6.65-.92L12 2.2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.2l2.95 6.06 6.65.92-4.82 4.66 1.16 6.6L12 17.3l-5.94 3.14 1.16-6.6L2.4 9.18l6.65-.92L12 2.2z"/></svg></div><p class="rtext">&ldquo;Tuve una muy buena experiencia con el tratamiento hecho por el doctor Esparza, y en general la atención de todo el personal. Estoy muy agradecido con todos.&rdquo;</p><div class="rhead"><div class="ravatar a1">L</div><div class="rname">Luis E.</div><span class="rlang">Español</span></div></div>
+<div class="rcard reveal"><div class="rstars"><svg viewBox="0 0 24 24"><path d="M12 2.2l2.95 6.06 6.65.92-4.82 4.66 1.16 6.6L12 17.3l-5.94 3.14 1.16-6.6L2.4 9.18l6.65-.92L12 2.2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.2l2.95 6.06 6.65.92-4.82 4.66 1.16 6.6L12 17.3l-5.94 3.14 1.16-6.6L2.4 9.18l6.65-.92L12 2.2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.2l2.95 6.06 6.65.92-4.82 4.66 1.16 6.6L12 17.3l-5.94 3.14 1.16-6.6L2.4 9.18l6.65-.92L12 2.2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.2l2.95 6.06 6.65.92-4.82 4.66 1.16 6.6L12 17.3l-5.94 3.14 1.16-6.6L2.4 9.18l6.65-.92L12 2.2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.2l2.95 6.06 6.65.92-4.82 4.66 1.16 6.6L12 17.3l-5.94 3.14 1.16-6.6L2.4 9.18l6.65-.92L12 2.2z"/></svg></div><p class="rtext">&ldquo;Excelente servicio y calidad, muy buena atención y muy buen trato, y no dolor. Dr. Esparza muy paciente…&rdquo;</p><div class="rhead"><div class="ravatar a0">G</div><div class="rname">Gabriela R.</div><span class="rlang">Español</span></div></div>
+<div class="rcard reveal"><div class="rstars"><svg viewBox="0 0 24 24"><path d="M12 2.2l2.95 6.06 6.65.92-4.82 4.66 1.16 6.6L12 17.3l-5.94 3.14 1.16-6.6L2.4 9.18l6.65-.92L12 2.2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.2l2.95 6.06 6.65.92-4.82 4.66 1.16 6.6L12 17.3l-5.94 3.14 1.16-6.6L2.4 9.18l6.65-.92L12 2.2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.2l2.95 6.06 6.65.92-4.82 4.66 1.16 6.6L12 17.3l-5.94 3.14 1.16-6.6L2.4 9.18l6.65-.92L12 2.2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.2l2.95 6.06 6.65.92-4.82 4.66 1.16 6.6L12 17.3l-5.94 3.14 1.16-6.6L2.4 9.18l6.65-.92L12 2.2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.2l2.95 6.06 6.65.92-4.82 4.66 1.16 6.6L12 17.3l-5.94 3.14 1.16-6.6L2.4 9.18l6.65-.92L12 2.2z"/></svg></div><p class="rtext">&ldquo;Es la mejor experiencia que me ha tocado: buen doctor, muy paciente, y la recepcionista Angy siempre muy amable…&rdquo;</p><div class="rhead"><div class="ravatar a1">M</div><div class="rname">Monica R.</div><span class="rlang">Español</span></div></div>
+<div class="rcard reveal"><div class="rstars"><svg viewBox="0 0 24 24"><path d="M12 2.2l2.95 6.06 6.65.92-4.82 4.66 1.16 6.6L12 17.3l-5.94 3.14 1.16-6.6L2.4 9.18l6.65-.92L12 2.2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.2l2.95 6.06 6.65.92-4.82 4.66 1.16 6.6L12 17.3l-5.94 3.14 1.16-6.6L2.4 9.18l6.65-.92L12 2.2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.2l2.95 6.06 6.65.92-4.82 4.66 1.16 6.6L12 17.3l-5.94 3.14 1.16-6.6L2.4 9.18l6.65-.92L12 2.2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.2l2.95 6.06 6.65.92-4.82 4.66 1.16 6.6L12 17.3l-5.94 3.14 1.16-6.6L2.4 9.18l6.65-.92L12 2.2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.2l2.95 6.06 6.65.92-4.82 4.66 1.16 6.6L12 17.3l-5.94 3.14 1.16-6.6L2.4 9.18l6.65-.92L12 2.2z"/></svg></div><p class="rtext">&ldquo;Me encantan los servicios de la oficina Esparza. El personal súper amable.&rdquo;</p><div class="rhead"><div class="ravatar a0">J</div><div class="rname">Juan R.</div><span class="rlang">Español</span></div></div>
+    </div>
+    <div class="reviews-cta"><a href="https://esparzadentistry.com/testimonials/" target="_blank" rel="noopener" class="btn-ghost"><svg viewBox="0 0 24 24"><path d="M12 2.2l2.95 6.06 6.65.92-4.82 4.66 1.16 6.6L12 17.3l-5.94 3.14 1.16-6.6L2.4 9.18l6.65-.92L12 2.2z"/></svg><span class="t" data-es="Ver todas las reseñas">See all reviews</span></a></div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="sec">
+  <div class="sec-in">
+    <div class="sec-head"><div class="eyebrow"><span class="t" data-es="Cómo funciona">How it works</span></div><h2 class="sec-title"><span class="t" data-es="Tu nueva sonrisa en 3 pasos">Your new smile in 3 steps</span></h2></div>
+    <div class="proc-grid">
+      <div class="pstep reveal"><div class="pnum">1</div><div class="ptitle"><span class="t" data-es="Consulta gratis">Free consultation</span></div><div class="pdesc"><span class="t" data-es="Evaluamos tu caso y resolvemos todas tus dudas, en español o en inglés.">We evaluate your case and answer every question, in English or Spanish.</span></div></div>
+      <div class="pstep reveal"><div class="pnum">2</div><div class="ptitle"><span class="t" data-es="Tu plan personalizado">Your personalized plan</span></div><div class="pdesc"><span class="t" data-es="Recibes opciones claras, el costo exacto y opciones de financiamiento antes de decidir.">You get clear options, the exact cost and financing choices before deciding.</span></div></div>
+      <div class="pstep reveal"><div class="pnum">3</div><div class="ptitle"><span class="t" data-es="Tratamiento y seguimiento">Treatment and follow-up</span></div><div class="pdesc"><span class="t" data-es="Te acompañamos en cada paso hasta que vuelvas a amar tu sonrisa.">We take care of you at every step until you love your smile again.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA MID -->
+<div class="cta-mid">
+  <h2><span class="t" data-es="¿Listo para volver a amar tu sonrisa?">Ready to love your smile again?</span></h2>
+  <p><span class="t" data-es="Agenda hoy tu consulta gratis de implantes o Invisalign. Resolvemos todas tus dudas sin compromiso.">Book your free implant or Invisalign consultation today. We'll answer all your questions with no obligation.</span></p>
+  <div class="hero-ctas"><a href="#agenda" class="btn-yellow"><svg viewBox="0 0 24 24"><path d="M7 2a1 1 0 011 1v1h8V3a1 1 0 112 0v1h1a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V6a2 2 0 012-2h1V3a1 1 0 011-1zm13 8H4v10h16V10zM7 13h3v3H7v-3z"/></svg><span class="t" data-es="Agendar mi consulta gratis">Book my free consultation</span></a><a href="tel:+19099221400" class="btn-ghost"><svg viewBox="0 0 512 512"><path d="M164.9 24.6c-7.7-18.6-28-28.5-47.4-23.2l-88 24C12.1 30.2 0 46 0 64C0 311.4 200.6 512 448 512c18 0 33.8-12.1 38.6-29.5l24-88c5.3-19.4-4.6-39.7-23.2-47.4l-96-40c-16.3-6.8-35.2-2.1-46.3 11.6l-40.4 49.3c-68.9-32.6-124.5-88.2-157.1-157.1l49.3-40.4c13.7-11.2 18.4-30 11.6-46.3l-40-96z"/></svg>(909) 922-1400</a></div>
+</div>
+
+<!-- BOOKING (replace the form with the GoHighLevel calendar once it is set up) -->
+<section class="sec" id="agenda">
+  <div class="sec-in">
+    <div class="sec-head"><div class="eyebrow"><span class="t" data-es="Consulta gratis">Free consultation</span></div><h2 class="sec-title"><span class="t" data-es="Solicita tu cita">Request your appointment</span></h2><p class="sec-body"><span class="t" data-es="Déjanos tus datos y nuestro equipo te contacta para confirmar tu día y hora.">Leave your details and our team will contact you to confirm your day and time.</span></p></div>
+    <div class="book-wrap">
+    <div class="incl reveal">
+      <h3><span class="t" data-es="Lo que incluye tu consulta gratis">What your free consultation includes</span></h3>
+      <ul>
+        <li><svg viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-8 8a1 1 0 01-1.4 0l-4-4a1 1 0 011.4-1.4L8 12.6l7.3-7.3a1 1 0 011.4 0z"/></svg><span class="t" data-es="Una valoración de tu caso con uno de nuestros doctores">An evaluation of your case with one of our doctors</span></li>
+        <li><svg viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-8 8a1 1 0 01-1.4 0l-4-4a1 1 0 011.4-1.4L8 12.6l7.3-7.3a1 1 0 011.4 0z"/></svg><span class="t" data-es="Una explicación clara de tus opciones, en español o en inglés">A clear explanation of your options, in English or Spanish</span></li>
+        <li><svg viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-8 8a1 1 0 01-1.4 0l-4-4a1 1 0 011.4-1.4L8 12.6l7.3-7.3a1 1 0 011.4 0z"/></svg><span class="t" data-es="Tu plan de tratamiento personalizado y su costo exacto">Your personalized treatment plan and its exact cost</span></li>
+        <li><svg viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-8 8a1 1 0 01-1.4 0l-4-4a1 1 0 011.4-1.4L8 12.6l7.3-7.3a1 1 0 011.4 0z"/></svg><span class="t" data-es="Opciones de financiamiento mensual para que el costo no sea un obstáculo">Monthly financing options so the cost isn't an obstacle</span></li>
+        <li><svg viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-8 8a1 1 0 01-1.4 0l-4-4a1 1 0 011.4-1.4L8 12.6l7.3-7.3a1 1 0 011.4 0z"/></svg><span class="t" data-es="Sin compromiso y sin presión">No obligation and no pressure</span></li>
+      </ul>
+      <div class="incl-foot"><span class="t" data-es="Ontario · Chino · Rialto · &lt;a href=&quot;tel:+19099221400&quot;&gt;(909) 922-1400&lt;/a&gt;">Ontario · Chino · Rialto · <a href="tel:+19099221400">(909) 922-1400</a></span></div>
+    </div>
+    <form class="book" id="bookForm">
+      <div class="fg">
+        <input class="fi" type="text" name="name" required placeholder="Full name" data-ph-es="Nombre completo" autocomplete="name" />
+        <input class="fi" type="tel" name="phone" required placeholder="Phone" data-ph-es="Teléfono" autocomplete="tel" />
+        <select class="fi" name="treatment" aria-label="Treatment">
+          <option value="Dental implants" data-es="Implantes dentales">Dental implants</option>
+          <option value="Mini implants / loose dentures" data-es="Mini implantes / dentadura floja">Mini implants / loose dentures</option>
+          <option value="Invisalign" data-es="Invisalign">Invisalign</option>
+          <option value="Other treatment" data-es="Otro tratamiento">Other treatment</option>
+        </select>
+        <select class="fi" name="office" aria-label="Office">
+          <option value="Ontario" data-es="Ontario">Ontario</option>
+          <option value="Chino" data-es="Chino">Chino</option>
+          <option value="Rialto" data-es="Rialto">Rialto</option>
+        </select>
+        <button class="btn-main full" type="submit"><svg viewBox="0 0 24 24"><path d="M7 2a1 1 0 011 1v1h8V3a1 1 0 112 0v1h1a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V6a2 2 0 012-2h1V3a1 1 0 011-1zm13 8H4v10h16V10zM7 13h3v3H7v-3z"/></svg><span class="t" data-es="Solicitar mi consulta gratis">Request my free consultation</span></button>
+      </div>
+      <div class="book-ok" id="bookOk"><span class="t" data-es="Gracias. Tu mensaje está listo para enviar. Si no se abrió, llámanos al (909) 922-1400.">Thank you! Your message is ready to send. If it didn't open, call us at (909) 922-1400.</span></div>
+      <p class="book-note"><span class="t" data-es="¿Prefieres hablar ahora? Llama al &lt;a href=&quot;tel:+19099221400&quot;&gt;(909) 922-1400&lt;/a&gt;">Prefer to talk now? Call <a href="tel:+19099221400">(909) 922-1400</a></span></p>
+    </form>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATIONS -->
+<section class="sec" id="contacto">
+  <div class="sec-in">
+    <div class="sec-head"><div class="eyebrow"><span class="t" data-es="Clínicas">Locations</span></div><h2 class="sec-title"><span class="t" data-es="Tres clínicas cerca de ti">Three offices close to you</span></h2></div>
+    <div class="ogrid">
+<div class="ocard" data-office="Ontario"><img class="ophoto" src="assets/clinica-ontario.jpg" alt="Esparza Dentistry Ontario office" loading="lazy" /><div class="ocity"><span class="t" data-es="Clínica Ontario">Ontario Office</span></div>
+  <div class="oaddr">213 W G St Suite B<br>Ontario, CA 91762</div>
+  <a class="ophone" href="tel:+19099221400"><svg viewBox="0 0 512 512"><path d="M164.9 24.6c-7.7-18.6-28-28.5-47.4-23.2l-88 24C12.1 30.2 0 46 0 64C0 311.4 200.6 512 448 512c18 0 33.8-12.1 38.6-29.5l24-88c5.3-19.4-4.6-39.7-23.2-47.4l-96-40c-16.3-6.8-35.2-2.1-46.3 11.6l-40.4 49.3c-68.9-32.6-124.5-88.2-157.1-157.1l49.3-40.4c13.7-11.2 18.4-30 11.6-46.3l-40-96z"/></svg>(909) 922-1400</a>
+  <a class="omaps" href="https://maps.google.com/?q=213+W+G+St+Suite+B+Ontario+CA+91762" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span class="t" data-es="Cómo llegar">Get directions</span></a></div>
+<div class="ocard" data-office="Chino"><img class="ophoto" src="assets/clinica-chino.jpg" alt="Esparza Dentistry Chino office" loading="lazy" /><div class="ocity"><span class="t" data-es="Clínica Chino">Chino Office</span></div>
+  <div class="oaddr">5250 Philadelphia St Unit 0<br>Chino, CA 91710</div>
+  <a class="ophone" href="tel:+19096962144"><svg viewBox="0 0 512 512"><path d="M164.9 24.6c-7.7-18.6-28-28.5-47.4-23.2l-88 24C12.1 30.2 0 46 0 64C0 311.4 200.6 512 448 512c18 0 33.8-12.1 38.6-29.5l24-88c5.3-19.4-4.6-39.7-23.2-47.4l-96-40c-16.3-6.8-35.2-2.1-46.3 11.6l-40.4 49.3c-68.9-32.6-124.5-88.2-157.1-157.1l49.3-40.4c13.7-11.2 18.4-30 11.6-46.3l-40-96z"/></svg>(909) 696-2144</a>
+  <a class="omaps" href="https://maps.app.goo.gl/XQo4jw7uqfFBgcAP9" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span class="t" data-es="Cómo llegar">Get directions</span></a></div>
+<div class="ocard" data-office="Rialto"><img class="ophoto" src="assets/clinica-rialto.jpg" alt="Esparza Dentistry Rialto office" loading="lazy" /><div class="ocity"><span class="t" data-es="Clínica Rialto">Rialto Office</span></div>
+  <div class="oaddr">786 E Foothill Blvd #D<br>Rialto, CA 92376</div>
+  <a class="ophone" href="tel:+19098638001"><svg viewBox="0 0 512 512"><path d="M164.9 24.6c-7.7-18.6-28-28.5-47.4-23.2l-88 24C12.1 30.2 0 46 0 64C0 311.4 200.6 512 448 512c18 0 33.8-12.1 38.6-29.5l24-88c5.3-19.4-4.6-39.7-23.2-47.4l-96-40c-16.3-6.8-35.2-2.1-46.3 11.6l-40.4 49.3c-68.9-32.6-124.5-88.2-157.1-157.1l49.3-40.4c13.7-11.2 18.4-30 11.6-46.3l-40-96z"/></svg>(909) 863-8001</a>
+  <a class="omaps" href="https://maps.app.goo.gl/nsp1eRsSJkrXiYGD6" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span class="t" data-es="Cómo llegar">Get directions</span></a></div>
+    </div>
+    <div class="mapbox">
+      <div class="tabs" role="tablist" aria-label="Offices">
+        <button class="tab" role="tab" aria-selected="true" data-office="Ontario">Ontario</button>
+        <button class="tab" role="tab" aria-selected="false" data-office="Chino">Chino</button>
+        <button class="tab" role="tab" aria-selected="false" data-office="Rialto">Rialto</button>
+      </div>
+      <iframe id="mapFrame" title="Esparza Dentistry map" src="https://www.google.com/maps?q=213+W+G+St+Suite+B,+Ontario,+CA+91762&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+    <p class="areas"><span class="t" data-es="Atendemos a pacientes de Ontario, Chino, Chino Hills, Rialto, Rancho Cucamonga, Upland, Pomona, Claremont, Fontana, Eastvale, Riverside y todo el sur de California.">Serving Ontario, Chino, Chino Hills, Rialto, Rancho Cucamonga, Upland, Pomona, Claremont, Fontana, Eastvale, Riverside and all of Southern California.</span></p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec" id="faq">
+  <div class="sec-in">
+    <div class="sec-head"><div class="eyebrow"><span class="t" data-es="Preguntas frecuentes">FAQ</span></div><h2 class="sec-title"><span class="t" data-es="Lo que quieres saber antes de venir">What you want to know before your visit</span></h2></div>
+    <div class="faq-wrap">
+<div class="fitem"><button class="fq" aria-expanded="false"><span class="t" data-es="¿La consulta de verdad es gratis?">Is the consultation really free?</span><svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></button><div class="fa"><span class="t" data-es="Sí. Tu consulta de implantes o de Invisalign es gratis. El doctor evalúa tu caso, te explica tus opciones y te da un plan claro sin compromiso.">Yes. Your implant or Invisalign consultation is free. The doctor evaluates your case, explains your options and gives you a clear plan with no obligation.</span></div></div>
+<div class="fitem"><button class="fq" aria-expanded="false"><span class="t" data-es="¿Cuánto cuestan los implantes dentales?">How much do dental implants cost?</span><svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></button><div class="fa"><span class="t" data-es="Depende de cuántos dientes necesitas reemplazar y del tipo de implante. Los mini implantes son una opción más económica. En tu consulta gratis te damos un presupuesto exacto.">It depends on how many teeth you need to replace and the type of implant. Mini implants are a more affordable option. At your free consultation we give you an exact estimate.</span></div></div>
+<div class="fitem"><button class="fq" aria-expanded="false"><span class="t" data-es="¿Tienen financiamiento?">Do you offer financing?</span><svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></button><div class="fa"><span class="t" data-es="Sí. Trabajamos con CareCredit, Sunbit, Proceed Finance y Cherry para que puedas pagar tu tratamiento en mensualidades.">Yes. We work with CareCredit, Sunbit, Proceed Finance and Cherry so you can split your treatment into monthly payments.</span></div></div>
+<div class="fitem"><button class="fq" aria-expanded="false"><span class="t" data-es="¿Hablan español?">Do you speak Spanish?</span><svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></button><div class="fa"><span class="t" data-es="Sí. Todo nuestro equipo habla español e inglés, igual que nuestros doctores.">Yes. Our whole team speaks Spanish and English, and so do our doctors.</span></div></div>
+<div class="fitem"><button class="fq" aria-expanded="false"><span class="t" data-es="¿Qué diferencia hay entre implantes tradicionales y mini implantes?">What is the difference between traditional and mini implants?</span><svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></button><div class="fa"><span class="t" data-es="Los mini implantes miden aproximadamente la mitad, requieren menos cirugía y sanan más rápido, y se usan mucho para fijar dentaduras. Los implantes tradicionales son la mejor opción para algunos dientes individuales. Te decimos cuál le conviene a tu caso.">Mini implants are about half the size, require less surgery and heal faster, and are often used to stabilize dentures. Traditional implants are the best choice for some single teeth. We will tell you which one fits your case.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="foot-grid">
+    <div class="foot-brand"><img src="assets/logo.png" alt="Esparza Dentistry" /><p><span class="t" data-es="Una familia de dentistas cuidando al Inland Empire desde 1996. Implantes dentales, Invisalign y atención para toda la familia. Hablamos español.">A family of dentists caring for the Inland Empire since 1996. Dental implants, Invisalign and care for the whole family. Se habla español.</span></p></div>
+    <div><h4><span class="t" data-es="Clínicas">Offices</span></h4><ul>
+      <li class="foot-office"><b>Ontario</b><a href="tel:+19099221400">(909) 922-1400</a></li>
+      <li class="foot-office"><b>Chino</b><a href="tel:+19096962144">(909) 696-2144</a></li>
+      <li class="foot-office"><b>Rialto</b><a href="tel:+19098638001">(909) 863-8001</a></li>
+    </ul></div>
+    <div><h4><span class="t" data-es="Explora">Explore</span></h4><ul>
+      <li><a href="#tratamientos"><span class="t" data-es="Tratamientos">Treatments</span></a></li>
+      <li><a href="#doctores"><span class="t" data-es="Nuestros doctores">Our doctors</span></a></li>
+      <li><a href="#resenas"><span class="t" data-es="Reseñas">Reviews</span></a></li>
+      <li><a href="#faq"><span class="t" data-es="Preguntas frecuentes">FAQ</span></a></li>
+      <li><a href="#agenda"><span class="t" data-es="Consulta gratis">Free consultation</span></a></li>
+    </ul></div>
+    <div><h4><span class="t" data-es="Síguenos">Follow us</span></h4><ul>
+      <li><a href="https://www.facebook.com/esparzadentistry/" target="_blank" rel="noopener">Facebook</a></li>
+      <li><a href="https://www.instagram.com/esparzadentistry/" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="https://www.youtube.com/@esparzadentistry3427" target="_blank" rel="noopener">YouTube</a></li>
+    </ul></div>
+  </div>
+  <div class="foot-bottom"><span>© 2026 Esparza Dentistry · Ontario · Chino · Rialto, CA</span><a href="https://esparzadentistry.com/privacy-policy/"><span class="t" data-es="Política de privacidad">Privacy Policy</span></a></div>
+</footer>
+
+<a href="tel:+19099221400" id="float-call"><svg viewBox="0 0 512 512"><path d="M164.9 24.6c-7.7-18.6-28-28.5-47.4-23.2l-88 24C12.1 30.2 0 46 0 64C0 311.4 200.6 512 448 512c18 0 33.8-12.1 38.6-29.5l24-88c5.3-19.4-4.6-39.7-23.2-47.4l-96-40c-16.3-6.8-35.2-2.1-46.3 11.6l-40.4 49.3c-68.9-32.6-124.5-88.2-157.1-157.1l49.3-40.4c13.7-11.2 18.4-30 11.6-46.3l-40-96z"/></svg>(909) 922-1400</a>
+<div class="sticky-bar">
+  <a href="tel:+19099221400" class="sb-btn sb-call" aria-label="Call"><svg viewBox="0 0 512 512"><path d="M164.9 24.6c-7.7-18.6-28-28.5-47.4-23.2l-88 24C12.1 30.2 0 46 0 64C0 311.4 200.6 512 448 512c18 0 33.8-12.1 38.6-29.5l24-88c5.3-19.4-4.6-39.7-23.2-47.4l-96-40c-16.3-6.8-35.2-2.1-46.3 11.6l-40.4 49.3c-68.9-32.6-124.5-88.2-157.1-157.1l49.3-40.4c13.7-11.2 18.4-30 11.6-46.3l-40-96z"/></svg></a>
+  <a href="sms:+19099221400" class="sb-btn sb-text" aria-label="Text"><svg viewBox="0 0 24 24"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2zM7 9h10v2H7V9zm6 5H7v-2h6v2zm4-6H7V6h10v2z"/></svg></a>
+  <a href="#agenda" class="sb-btn sb-book"><svg viewBox="0 0 24 24"><path d="M7 2a1 1 0 011 1v1h8V3a1 1 0 112 0v1h1a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V6a2 2 0 012-2h1V3a1 1 0 011-1zm13 8H4v10h16V10zM7 13h3v3H7v-3z"/></svg><span class="t" data-es="Consulta gratis">Free consultation</span></a>
+</div>
+
+<script>
+{
+  // ── Language: English by default, Spanish on demand (remembered when the browser allows) ──
+  const nodes = document.querySelectorAll('.t');
+  nodes.forEach(n => { n.dataset.en = n.innerHTML; });
+  const phs = document.querySelectorAll('[data-ph-es]');
+  phs.forEach(p => { p.dataset.phEn = p.placeholder; });
+  const opts = document.querySelectorAll('option[data-es]');
+  opts.forEach(o => { o.dataset.en = o.textContent; });
+  let lang = 'en';
+  function setLang(l) {
+    lang = l;
+    nodes.forEach(n => { n.innerHTML = l === 'es' ? n.dataset.es : n.dataset.en; });
+    phs.forEach(p => { p.placeholder = l === 'es' ? p.dataset.phEs : p.dataset.phEn; });
+    opts.forEach(o => { o.textContent = l === 'es' ? o.dataset.es : o.dataset.en; });
+    document.documentElement.lang = l;
+    document.getElementById('langLbl').textContent = l === 'es' ? 'English' : 'Español';
+    try { localStorage.setItem('esp-lang', l); } catch (e) {}
+  }
+  let saved = null;
+  try { saved = localStorage.getItem('esp-lang'); } catch (e) {}
+  const wantEs = location.hash === '#es' || saved === 'es' || (!saved && (navigator.language || '').toLowerCase().startsWith('es'));
+  if (wantEs) setLang('es');
+  document.getElementById('langBtn').addEventListener('click', () => setLang(lang === 'es' ? 'en' : 'es'));
+
+  // ── Mobile menu ──
+  const burger = document.getElementById('navBurger'), links = document.getElementById('navLinks');
+  burger.addEventListener('click', () => { const o = links.classList.toggle('open'); burger.setAttribute('aria-expanded', String(o)); });
+  links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { links.classList.remove('open'); burger.setAttribute('aria-expanded', 'false'); }));
+
+  // ── FAQ ──
+  document.querySelectorAll('.fq').forEach(btn => btn.addEventListener('click', () => {
+    const ans = btn.nextElementSibling, open = ans.classList.contains('open');
+    document.querySelectorAll('.fa').forEach(a => a.classList.remove('open'));
+    document.querySelectorAll('.fq').forEach(q => { q.classList.remove('open'); q.setAttribute('aria-expanded', 'false'); });
+    if (!open) { ans.classList.add('open'); btn.classList.add('open'); btn.setAttribute('aria-expanded', 'true'); }
+  }));
+
+  // ── Scroll reveal ──
+  const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } }), { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+
+
+  // ── v2: navbar shrink ──
+  const nav = document.getElementById('navbar');
+  addEventListener('scroll', () => nav.classList.toggle('shrink', scrollY > 40), { passive: true });
+
+  // ── v2: counters count up ──
+  const cobs = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return; cobs.unobserve(e.target);
+    const el = e.target, to = +el.dataset.to, suf = el.dataset.suf || ''; let n = 0;
+    const step = Math.max(1, Math.ceil(to / 30));
+    const iv = setInterval(() => { n = Math.min(to, n + step); el.textContent = n + suf; if (n >= to) clearInterval(iv); }, 40);
+  }), { threshold: 0.6 });
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.querySelectorAll('.cnt-num[data-to]').forEach(c => { c.textContent = '0' + (c.dataset.suf || ''); cobs.observe(c); });
+
+  // ── v2: map tabs + office cards ──
+  const maps = { Ontario: '213 W G St Suite B, Ontario, CA 91762', Chino: '5250 Philadelphia St, Chino, CA 91710', Rialto: '786 E Foothill Blvd, Rialto, CA 92376' };
+  const frame = document.getElementById('mapFrame');
+  const cards = document.querySelectorAll('.ocard');
+  function pick(o) {
+    frame.src = 'https://www.google.com/maps?q=' + encodeURIComponent(maps[o]) + '&output=embed';
+    document.querySelectorAll('.tab').forEach(b => b.setAttribute('aria-selected', String(b.dataset.office === o)));
+    cards.forEach(c => c.classList.toggle('on', c.dataset.office === o));
+  }
+  document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () => pick(b.dataset.office)));
+  cards.forEach(c => c.addEventListener('click', e => { if (!e.target.closest('a')) pick(c.dataset.office); }));
+  cards[0] && cards[0].classList.add('on');
+
+  // ── v2: service buttons preselect the treatment in the form ──
+  document.querySelectorAll('[data-treat]').forEach(a => a.addEventListener('click', () => {
+    const s = document.querySelector('#bookForm select[name=treatment]'); if (s) s.value = a.dataset.treat;
+  }));
+
+  // ── Booking form: opens a prefilled text message to the Ontario office (temporary until the GHL calendar is connected) ──
+  const phones = { Ontario: '+19099221400', Chino: '+19096962144', Rialto: '+19098638001' };
+  document.getElementById('bookForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const d = new FormData(e.target);
+    const tr = e.target.treatment; const treat = tr.options[tr.selectedIndex].textContent.toLowerCase();
+    const msg = lang === 'es'
+      ? `Hola, soy ${d.get('name')}. Quiero agendar mi consulta gratis de ${treat} en la clínica de ${d.get('office')}. Mi teléfono es ${d.get('phone')}.`
+      : `Hi, I'm ${d.get('name')}. I'd like to book my free ${treat} consultation at the ${d.get('office')} office. My phone is ${d.get('phone')}.`;
+    document.getElementById('bookOk').style.display = 'block';
+    location.href = 'sms:' + (phones[d.get('office')] || phones.Ontario) + '?&body=' + encodeURIComponent(msg);
+  });
+}
+</script>
+</body>
+</html>
